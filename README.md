@@ -1,1 +1,0 @@
-# Smart-crop-Advisory
